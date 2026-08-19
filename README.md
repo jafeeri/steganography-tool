@@ -139,4 +139,4 @@ This is an **educational tool** built to teach LSB steganography.
 
 ## License
 
-[MIT](LICENSE) © Ali Jaffery ([@jafeeri](https://github.com/jafeeri))
+[MIT](LICENSE) © Ali Mehdi Jaffery ([@jafeeri](https://github.com/jafeeri))

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Stego outputs & scratch (don't commit carriers with hidden data)
+secret.*
+out.*
+recovered.*
+*_out.png
+*_out.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
